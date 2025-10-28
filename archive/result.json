@@ -1,0 +1,698 @@
+{
+  "portfolio": {
+    "BTC": {
+      "ticker": "BTC",
+      "market_data": {
+        "symbol": "BTC/USDT",
+        "timestamp": "2025-10-10 22:58:28.577526",
+        "price": 121657.0,
+        "volume_24h": 2463855962.5978355,
+        "price_change_24h": -0.657,
+        "high_24h": 122608.0,
+        "low_24h": 119651.47,
+        "rsi_14": 60.05732654480101,
+        "rsi_7": 58.25601732860478,
+        "macd": 2450.7067124222376,
+        "macd_signal": 1940.0623125384402,
+        "macd_histogram": 510.6443998837974,
+        "bb_upper": 127545.0028416987,
+        "bb_middle": 117091.71300000002,
+        "bb_lower": 106638.42315830133,
+        "bb_width": 17.854875590894608,
+        "sma_50": 114619.86439999999,
+        "sma_200": 106612.53439999999,
+        "ema_20": 118803.83963320807,
+        "ema_50": 116228.1790283485,
+        "ema_200": 108152.38547862617,
+        "obv": 405931.24684199993,
+        "atr": 2849.7727550534983,
+        "stoch_k": 73.4895300500781,
+        "stoch_d": 77.07321462894309,
+        "avwap": 115787.80198327615,
+        "avwap_distance": 5.068926014824576,
+        "rsi_divergence": null,
+        "oi_trend": null,
+        "funding_rate": 1.894e-05,
+        "open_interest": null,
+        "open_interest_change": null,
+        "long_short_ratio": 0.8846588767433095,
+        "support_levels": [
+          120574.94,
+          119651.47,
+          115100.0
+        ],
+        "resistance_levels": [
+          123894.99,
+          126199.63
+        ]
+      },
+      "signal": {
+        "action": "CAUTION",
+        "confidence": 50,
+        "reasons": [
+          "✓ Strong uptrend: Price above key moving averages",
+          "~ RSI at 60.1: Moderate momentum",
+          "✓ MACD bullish: Positive momentum",
+          "✓ Near support level ($120574.94): Good risk/reward",
+          "✗ Near resistance level ($123894.99): Limited upside",
+          "✓ Neutral funding rate: Balanced market",
+          "~ Price +5.1% from AVWAP",
+          "✓ Long/Short Ratio: 0.88 - Balanced",
+          "⚠ OI unavailable: leverage crowding check incomplete → downgraded"
+        ],
+        "risk_level": "MEDIUM",
+        "entry_price": 121657.0,
+        "stop_loss": 118163.4412,
+        "take_profit": [
+          126897.3382,
+          130390.897,
+          135631.2352
+        ],
+        "position_size_pct": 0.05,
+        "original_confidence": 38,
+        "original_action": "CAUTION"
+      },
+      "position_plan": {
+        "total_allocation": 500000.0,
+        "action": "CAUTION",
+        "risk_level": "MEDIUM",
+        "dca_plan": {
+          "total": 300000.0,
+          "frequency": "weekly",
+          "periods": 6,
+          "amount_per_period": 50000.0
+        },
+        "dip_plan": {
+          "total": 200000.0,
+          "levels": [
+            {
+              "tier": 1,
+              "price": 120574.94,
+              "amount": 100000.0,
+              "distance_pct": 0.8894350510040505
+            },
+            {
+              "tier": 2,
+              "price": 119651.47,
+              "amount": 70000.0,
+              "distance_pct": 1.6485117995676357
+            },
+            {
+              "tier": 3,
+              "price": 115100.0,
+              "amount": 30000.0,
+              "distance_pct": 5.389743294672727
+            }
+          ]
+        },
+        "immediate_buy": 0,
+        "risk_per_trade": 2.8716463499839704
+      },
+      "trend": "UPTREND",
+      "timestamp": "2025-10-10T22:58:28.578475",
+      "additional_analysis": {
+        "macro": {
+          "fear_greed": {
+            "value": 64,
+            "classification": "Greed",
+            "signal": "CAUTION",
+            "reason": "⚠ Greed (64): Market heating up, be cautious",
+            "score_adjustment": -8
+          },
+          "btc_dominance": {
+            "value": 57.10186233546944,
+            "reason": "✓ BTC Dominance high (57.1%): Bitcoin strength",
+            "score_adjustment": 5
+          }
+        },
+        "temporal": {
+          "halving_cycle": {
+            "reason": "✓ BTC Halving cycle: Month 18 (sweet spot)",
+            "score_adjustment": 10
+          },
+          "day_pattern": {
+            "reason": "~ Day pattern neutral",
+            "score_adjustment": 0
+          },
+          "seasonality": {
+            "reason": "✓ Seasonality: October historically strong",
+            "score_adjustment": 5
+          },
+          "volatility_regime": {
+            "reason": "~ Normal volatility (0.8x)",
+            "score_adjustment": 0
+          }
+        },
+        "correlation": {
+          "market_regime": {
+            "regime": "NEUTRAL",
+            "reason": "~ NEUTRAL regime: Mixed signals",
+            "score_adjustment": 0
+          }
+        },
+        "score_adjustments": [
+          -8,
+          5,
+          10,
+          0,
+          5,
+          0,
+          0
+        ],
+        "adjustment_summary": {
+          "original_confidence": 38,
+          "total_adjustment": 12,
+          "adjusted_confidence": 50,
+          "original_action": "CAUTION",
+          "adjusted_action": "CAUTION"
+        }
+      }
+    },
+    "ETH": {
+      "ticker": "ETH",
+      "market_data": {
+        "symbol": "ETH/USDT",
+        "timestamp": "2025-10-10 22:58:30.236647",
+        "price": 4353.78,
+        "volume_24h": 1585404380.717689,
+        "price_change_24h": -0.051,
+        "high_24h": 4393.63,
+        "low_24h": 4265.06,
+        "rsi_14": 49.10041403356496,
+        "rsi_7": 45.611461628723106,
+        "macd": 32.016785493508905,
+        "macd_signal": 19.96432550272445,
+        "macd_histogram": 12.052459990784456,
+        "bb_upper": 4717.850290002955,
+        "bb_middle": 4305.725,
+        "bb_lower": 3893.599709997046,
+        "bb_width": 19.143131064011502,
+        "sma_50": 4409.227199999999,
+        "sma_200": 3099.76805,
+        "ema_20": 4388.940261684773,
+        "ema_50": 4296.224659693156,
+        "ema_200": 3423.939583828422,
+        "obv": 7615669.498280004,
+        "atr": 180.8098204844632,
+        "stoch_k": 49.14828897338399,
+        "stoch_d": 60.3846457186852,
+        "avwap": 4149.00120835372,
+        "avwap_distance": 4.935616582467409,
+        "rsi_divergence": null,
+        "oi_trend": null,
+        "funding_rate": -1.283e-05,
+        "open_interest": null,
+        "open_interest_change": null,
+        "long_short_ratio": 2.092145949288806,
+        "support_levels": [
+          4311.04,
+          4276.76,
+          4265.06
+        ],
+        "resistance_levels": [
+          4384.06,
+          4490.0,
+          4490.64
+        ]
+      },
+      "signal": {
+        "action": "CAUTION",
+        "confidence": 30,
+        "reasons": [
+          "~ Sideways market: No clear trend",
+          "✓ RSI neutral (49.1): Healthy range for entry",
+          "✓ MACD bullish: Positive momentum",
+          "✓ Near support level ($4311.04): Good risk/reward",
+          "✗ Near resistance level ($4384.06): Limited upside",
+          "✓ Neutral funding rate: Balanced market",
+          "⚠ Low volume: Weak participation",
+          "~ Price +4.9% from AVWAP",
+          "✓ Long/Short Ratio: 2.09 - Balanced",
+          "⚠ OI unavailable: leverage crowding check incomplete → downgraded"
+        ],
+        "risk_level": "MEDIUM",
+        "entry_price": 4353.78,
+        "stop_loss": 4224.8192,
+        "take_profit": [
+          4547.2212,
+          4676.181999999999,
+          4869.623199999999
+        ],
+        "position_size_pct": 0.05,
+        "original_confidence": 38,
+        "original_action": "CAUTION"
+      },
+      "position_plan": {
+        "total_allocation": 500000.0,
+        "action": "CAUTION",
+        "risk_level": "MEDIUM",
+        "dca_plan": {
+          "total": 300000.0,
+          "frequency": "weekly",
+          "periods": 6,
+          "amount_per_period": 50000.0
+        },
+        "dip_plan": {
+          "total": 200000.0,
+          "levels": [
+            {
+              "tier": 1,
+              "price": 4311.04,
+              "amount": 100000.0,
+              "distance_pct": 0.9816756933055824
+            },
+            {
+              "tier": 2,
+              "price": 4276.76,
+              "amount": 70000.0,
+              "distance_pct": 1.7690374800747748
+            },
+            {
+              "tier": 3,
+              "price": 4265.06,
+              "amount": 30000.0,
+              "distance_pct": 2.03776947847616
+            }
+          ]
+        },
+        "immediate_buy": 0,
+        "risk_per_trade": 2.962042179439472
+      },
+      "trend": "SIDEWAYS",
+      "timestamp": "2025-10-10T22:58:30.237262",
+      "additional_analysis": {
+        "macro": {
+          "fear_greed": {
+            "value": 64,
+            "classification": "Greed",
+            "signal": "CAUTION",
+            "reason": "⚠ Greed (64): Market heating up, be cautious",
+            "score_adjustment": -8
+          },
+          "btc_dominance": {
+            "value": 57.10186233546944,
+            "reason": "✗ BTC Dominance high (57.1%): Capital fleeing alts",
+            "score_adjustment": -8
+          }
+        },
+        "temporal": {
+          "day_pattern": {
+            "reason": "~ Day pattern neutral",
+            "score_adjustment": 0
+          },
+          "seasonality": {
+            "reason": "✓ Seasonality: October historically strong",
+            "score_adjustment": 5
+          },
+          "volatility_regime": {
+            "reason": "~ Normal volatility (0.7x)",
+            "score_adjustment": 0
+          }
+        },
+        "correlation": {
+          "btc_correlation": {
+            "reason": "✓ High BTC correlation (0.84): Riding BTC uptrend",
+            "score_adjustment": 8
+          },
+          "relative_strength": {
+            "reason": "⚠ Underperforming BTC (-7.7%p)",
+            "score_adjustment": -5
+          },
+          "market_regime": {
+            "regime": "NEUTRAL",
+            "reason": "~ NEUTRAL regime: Mixed signals",
+            "score_adjustment": 0
+          }
+        },
+        "score_adjustments": [
+          -8,
+          -8,
+          0,
+          5,
+          0,
+          8,
+          -5,
+          0
+        ],
+        "adjustment_summary": {
+          "original_confidence": 38,
+          "total_adjustment": -8,
+          "adjusted_confidence": 30,
+          "original_action": "CAUTION",
+          "adjusted_action": "CAUTION"
+        }
+      }
+    },
+    "SOL": {
+      "ticker": "SOL",
+      "market_data": {
+        "symbol": "SOL/USDT",
+        "timestamp": "2025-10-10 22:58:31.933208",
+        "price": 223.17,
+        "volume_24h": 635744303.70144,
+        "price_change_24h": 0.0,
+        "high_24h": 224.46,
+        "low_24h": 216.53,
+        "rsi_14": 51.03604710642554,
+        "rsi_7": 49.373087403923535,
+        "macd": 2.141339075381893,
+        "macd_signal": 2.2864115350127707,
+        "macd_histogram": -0.14507245963087767,
+        "bb_upper": 242.28587150412872,
+        "bb_middle": 219.32799999999997,
+        "bb_lower": 196.37012849587123,
+        "bb_width": 20.934738386461145,
+        "sma_50": 217.72400000000002,
+        "sma_200": 171.99955000000003,
+        "ema_20": 222.74818855804307,
+        "ema_50": 214.82715332366325,
+        "ema_200": 182.32284872400754,
+        "obv": 75898758.681,
+        "atr": 11.696908248671784,
+        "stoch_k": 63.282231716511724,
+        "stoch_d": 69.5795706062204,
+        "avwap": 207.16165396079853,
+        "avwap_distance": 7.7274658379734396,
+        "rsi_divergence": null,
+        "oi_trend": null,
+        "funding_rate": 4.151e-05,
+        "open_interest": null,
+        "open_interest_change": null,
+        "long_short_ratio": 2.7230081906180197,
+        "support_levels": [
+          216.53,
+          204.29,
+          199.32
+        ],
+        "resistance_levels": [
+          237.0,
+          237.79,
+          241.82
+        ]
+      },
+      "signal": {
+        "action": "CAUTION",
+        "confidence": 22,
+        "reasons": [
+          "✓ Strong uptrend: Price above key moving averages",
+          "✓ RSI neutral (51.0): Healthy range for entry",
+          "✗ MACD bearish: Negative momentum",
+          "✓ Near support level ($216.53): Good risk/reward",
+          "✓ Neutral funding rate: Balanced market",
+          "⚠ Low volume: Weak participation",
+          "~ Price +7.7% from AVWAP",
+          "✗ Long/Short Ratio: 2.72 - Overcrowded longs",
+          "⚠ OI unavailable: leverage crowding check incomplete → downgraded"
+        ],
+        "risk_level": "MEDIUM",
+        "entry_price": 223.17,
+        "stop_loss": 212.1994,
+        "take_profit": [
+          239.62589999999997,
+          250.59649999999996,
+          267.0523999999999
+        ],
+        "position_size_pct": 0.05,
+        "original_confidence": 30,
+        "original_action": "CAUTION"
+      },
+      "position_plan": {
+        "total_allocation": 500000.0,
+        "action": "CAUTION",
+        "risk_level": "MEDIUM",
+        "dca_plan": {
+          "total": 300000.0,
+          "frequency": "weekly",
+          "periods": 6,
+          "amount_per_period": 50000.0
+        },
+        "dip_plan": {
+          "total": 200000.0,
+          "levels": [
+            {
+              "tier": 1,
+              "price": 216.53,
+              "amount": 100000.0,
+              "distance_pct": 2.9753103015638245
+            },
+            {
+              "tier": 2,
+              "price": 204.29,
+              "amount": 70000.0,
+              "distance_pct": 8.459918447820046
+            },
+            {
+              "tier": 3,
+              "price": 199.32,
+              "amount": 30000.0,
+              "distance_pct": 10.686920284984538
+            }
+          ]
+        },
+        "immediate_buy": 0,
+        "risk_per_trade": 4.91580409553255
+      },
+      "trend": "UPTREND",
+      "timestamp": "2025-10-10T22:58:31.933802",
+      "additional_analysis": {
+        "macro": {
+          "fear_greed": {
+            "value": 64,
+            "classification": "Greed",
+            "signal": "CAUTION",
+            "reason": "⚠ Greed (64): Market heating up, be cautious",
+            "score_adjustment": -8
+          },
+          "btc_dominance": {
+            "value": 57.10186233546944,
+            "reason": "✗ BTC Dominance high (57.1%): Capital fleeing alts",
+            "score_adjustment": -8
+          }
+        },
+        "temporal": {
+          "day_pattern": {
+            "reason": "~ Day pattern neutral",
+            "score_adjustment": 0
+          },
+          "seasonality": {
+            "reason": "✓ Seasonality: October historically strong",
+            "score_adjustment": 5
+          },
+          "volatility_regime": {
+            "reason": "~ Normal volatility (1.0x)",
+            "score_adjustment": 0
+          }
+        },
+        "correlation": {
+          "btc_correlation": {
+            "reason": "✓ High BTC correlation (0.82): Riding BTC uptrend",
+            "score_adjustment": 8
+          },
+          "relative_strength": {
+            "reason": "⚠ Underperforming BTC (-7.8%p)",
+            "score_adjustment": -5
+          },
+          "market_regime": {
+            "regime": "NEUTRAL",
+            "reason": "~ NEUTRAL regime: Mixed signals",
+            "score_adjustment": 0
+          }
+        },
+        "score_adjustments": [
+          -8,
+          -8,
+          0,
+          5,
+          0,
+          8,
+          -5,
+          0
+        ],
+        "adjustment_summary": {
+          "original_confidence": 30,
+          "total_adjustment": -8,
+          "adjusted_confidence": 22,
+          "original_action": "CAUTION",
+          "adjusted_action": "CAUTION"
+        }
+      }
+    },
+    "XRP": {
+      "ticker": "XRP",
+      "market_data": {
+        "symbol": "XRP/USDT",
+        "timestamp": "2025-10-10 22:58:33.613940",
+        "price": 2.8234,
+        "volume_24h": 220578137.9773,
+        "price_change_24h": 0.11,
+        "high_24h": 2.8372,
+        "low_24h": 2.7714,
+        "rsi_14": 43.51617315852211,
+        "rsi_7": 38.37085089473669,
+        "macd": -0.020029011826707688,
+        "macd_signal": -0.010031163955208672,
+        "macd_histogram": -0.009997847871499016,
+        "bb_upper": 3.057791014181015,
+        "bb_middle": 2.8905250000000002,
+        "bb_lower": 2.7232589858189855,
+        "bb_width": 11.573400277182499,
+        "sma_50": 2.9257980000000003,
+        "sma_200": 2.5805849999999997,
+        "ema_20": 2.906894707511291,
+        "ema_50": 2.9214989346058937,
+        "ema_200": 2.7142659362767123,
+        "obv": -101690696.51999927,
+        "atr": 0.11419582248151437,
+        "stoch_k": 18.259840189405157,
+        "stoch_d": 29.753778319238695,
+        "avwap": 2.922469500013177,
+        "avwap_distance": -3.3899241724415075,
+        "rsi_divergence": null,
+        "oi_trend": null,
+        "funding_rate": 5.477e-05,
+        "open_interest": null,
+        "open_interest_change": null,
+        "long_short_ratio": 3.916420845624385,
+        "support_levels": [
+          2.8223,
+          2.8132,
+          2.778
+        ],
+        "resistance_levels": [
+          2.8693,
+          2.8849,
+          2.8867
+        ]
+      },
+      "signal": {
+        "action": "WAIT",
+        "confidence": 6,
+        "reasons": [
+          "~ Sideways market: No clear trend",
+          "✓ RSI neutral (43.5): Healthy range for entry",
+          "✗ MACD bearish: Negative momentum",
+          "✓ Near support level ($2.82): Good risk/reward",
+          "✗ Near resistance level ($2.87): Limited upside",
+          "✓ Neutral funding rate: Balanced market",
+          "⚠ Low volume: Weak participation",
+          "~ Price -3.4% from AVWAP",
+          "✗ Long/Short Ratio: 3.92 - Overcrowded longs",
+          "⚠ OI unavailable: leverage crowding check incomplete → downgraded"
+        ],
+        "risk_level": "HIGH",
+        "entry_price": 2.8234,
+        "stop_loss": 2.7658539999999996,
+        "take_profit": [
+          2.9097190000000004,
+          2.9672650000000007,
+          3.053584000000001
+        ],
+        "position_size_pct": 0.0,
+        "original_confidence": 24,
+        "original_action": "WAIT"
+      },
+      "position_plan": {
+        "total_allocation": 0.0,
+        "action": "WAIT",
+        "risk_level": "HIGH",
+        "dca_plan": {
+          "total": 0.0,
+          "frequency": "weekly",
+          "periods": 6,
+          "amount_per_period": 0.0
+        },
+        "dip_plan": {
+          "total": 0.0,
+          "levels": [
+            {
+              "tier": 1,
+              "price": 2.8223,
+              "amount": 0.0,
+              "distance_pct": 0.03896011900545799
+            },
+            {
+              "tier": 2,
+              "price": 2.8132,
+              "amount": 0.0,
+              "distance_pct": 0.361266558050569
+            },
+            {
+              "tier": 3,
+              "price": 2.778,
+              "amount": 0.0,
+              "distance_pct": 1.6079903662251145
+            }
+          ]
+        },
+        "immediate_buy": 0,
+        "risk_per_trade": 2.0381809166253566
+      },
+      "trend": "SIDEWAYS",
+      "timestamp": "2025-10-10T22:58:33.614522",
+      "additional_analysis": {
+        "macro": {
+          "fear_greed": {
+            "value": 64,
+            "classification": "Greed",
+            "signal": "CAUTION",
+            "reason": "⚠ Greed (64): Market heating up, be cautious",
+            "score_adjustment": -8
+          },
+          "btc_dominance": {
+            "value": 57.10186233546944,
+            "reason": "✗ BTC Dominance high (57.1%): Capital fleeing alts",
+            "score_adjustment": -8
+          }
+        },
+        "temporal": {
+          "day_pattern": {
+            "reason": "~ Day pattern neutral",
+            "score_adjustment": 0
+          },
+          "seasonality": {
+            "reason": "~ Monthly seasonality neutral",
+            "score_adjustment": 0
+          },
+          "volatility_regime": {
+            "reason": "~ Normal volatility (0.7x)",
+            "score_adjustment": 0
+          }
+        },
+        "correlation": {
+          "btc_correlation": {
+            "reason": "✓ High BTC correlation (0.87): Riding BTC uptrend",
+            "score_adjustment": 8
+          },
+          "relative_strength": {
+            "reason": "✗ Significant underperformance vs BTC (-12.5%p)",
+            "score_adjustment": -10
+          },
+          "market_regime": {
+            "regime": "NEUTRAL",
+            "reason": "~ NEUTRAL regime: Mixed signals",
+            "score_adjustment": 0
+          }
+        },
+        "score_adjustments": [
+          -8,
+          -8,
+          0,
+          0,
+          0,
+          8,
+          -10,
+          0
+        ],
+        "adjustment_summary": {
+          "original_confidence": 24,
+          "total_adjustment": -18,
+          "adjusted_confidence": 6,
+          "original_action": "WAIT",
+          "adjusted_action": "WAIT"
+        }
+      }
+    }
+  },
+  "total_budget": 10000000.0,
+  "risk_profile": "moderate"
+}

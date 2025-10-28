@@ -1,0 +1,25 @@
+# Cryptocurrency Analysis Tool Requirements
+
+# Exchange connectivity and market data
+ccxt>=4.0.0
+
+# Data processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Technical analysis
+ta>=0.11.0
+
+# Signal processing (for divergence detection)
+scipy>=1.11.0
+
+# API requests (for additional data sources)
+requests>=2.31.0
+
+# Optional: for enhanced visualizations
+matplotlib>=3.7.0
+plotly>=5.17.0
+
+# Optional: for on-chain data
+# web3>=6.0.0
+# python-binance>=1.0.0
